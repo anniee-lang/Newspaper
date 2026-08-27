@@ -1,0 +1,9 @@
+{
+    "Id": "Newspaper",
+    "DisplayName": "Newspaper",
+    "Author": "Anniee",
+    "Version": "1.0.0",
+    "ManagerVersion": "0.22.0",
+    "AssemblyName": "Newspaper.dll",
+    "EntryMethod": "Newspaper.Main.Load"
+}
